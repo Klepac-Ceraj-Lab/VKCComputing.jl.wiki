@@ -43,10 +43,10 @@ if you're unsure about which computer system(s) you'll need to use.
   - `/dev/nvme0n1`
 - `/murray`: High-speed access, scratch space
   - 2 Tb SSD
-  - `/dev/sda1`
+  - `/dev/sdb1`
 - `/vassar` : High-speed access, long-term storage
   - 8 Tb SSD
-  - `/dev/sdb1`
+  - `/dev/sda1`
 ### ada
 
 - **Primary Administrator**: Kevin
