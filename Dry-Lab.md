@@ -37,16 +37,21 @@ if you're unsure about which computer system(s) you'll need to use.
 - `/grace`: General purpose, long-term storage
   - 10 Tb HDD
   - WD Elements
+  - external drive
   - `/dev/sdc1`
 - `/brewster`: High-speed access, databases, scratch space
   - 2 Tb NVMe
+  - internal drive
   - `/dev/nvme0n1`
 - `/murray`: High-speed access, scratch space
   - 2 Tb SSD
+  - external drive
   - `/dev/sdb1`
 - `/vassar` : High-speed access, long-term storage
   - 8 Tb SSD
+  - internal drive
   - `/dev/sda1`
+
 ### ada
 
 - **Primary Administrator**: Kevin
