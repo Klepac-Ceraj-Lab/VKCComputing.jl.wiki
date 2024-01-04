@@ -1,3 +1,3 @@
-Welcome to the SeqAudit.jl wiki!
+Welcome to the VKCComputing.jl wiki!
 
 Just checking it out.
